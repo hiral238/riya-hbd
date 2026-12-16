@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8efff">
+<title>To My Favourite Human — Riya's Birthday</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="nav"><div class="wrap"><div class="brand">to my favourite human ♡</div><div class="navlinks"><a href="#memories">Memories</a><a href="#little-things">12 things</a><a href="#letter">Letter</a><a href="#surprises">Surprises</a></div></div></div>
+<header class="hero" id="top">
+ <span class="hero-decoration d1">🦋</span><span class="hero-decoration d2">✧</span><span class="hero-decoration d3">🌷</span><span class="hero-decoration d4">♡</span>
+ <div class="hero-inner"><div class="eyebrow">a little universe made with love</div><div class="script" style="font-size:2rem">Hey Riya... 🦋</div>
+ <p class="intro">Someone who loves you a little extra has made something special just for you.<br>Welcome to your little universe.</p>
+ <div class="pill">✦ 25 December 2007 · A December-born star ✦</div>
+ <h1>Happy 19th<br><span>Birthday, Riya! 🎀</span></h1>
+ <div class="sub">To my favourite human, my forever partner in crime.</div>
+ <button class="cta" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Open Your Surprise ✨</button>
+ </div></header>
+<main>
+<section class="section" id="memories"><div class="wrap"><div class="section-head"><div class="eyebrow">pages from our camera roll</div><h2>Little Moments, <span class="script">Big Memories</span></h2><p>Twelve real snapshots from our story. Every photo is a page I never want to lose. ♡</p></div><div class="gallery" id="gallery"></div></div></section>
+<section class="section" id="little-things"><div class="wrap"><div class="section-head"><div class="eyebrow">a dozen reasons, and counting</div><h2>12 Little Things I Love About You 💗</h2><p>Tap each little note to turn it over.</p></div><div class="love-grid" id="loveGrid"></div></div></section>
+<section class="section" id="letter"><div class="wrap"><div class="section-head"><div class="eyebrow">folded with all my love</div><h2>A Little Letter for You 💌</h2><p>Some things deserve more than a text message.</p></div><div class="letter-area"><div class="envelope" id="envelope"><button class="cta open-letter" onclick="document.getElementById('envelope').classList.add('open')">Open your letter 💗</button><article class="letter">
+<h3 class="script" style="font-size:2rem">Dear Riya,</h3>
+<p>Happiest Birthday to my favourite human! 🎀💗</p>
+<p>Where do I even start? You're not just my best friend, you're my happiness, my gossip partner, my personal happiness package and one of the sweetest parts of my life.</p>
+<p>Thank you for being a part of my life and making even the most ordinary moments feel special. All our random talks, silly jokes, school memories, little secrets and those countless kand we've done together will always be some of my favourite memories.</p>
+<p>I wish I could go back to our school days and relive all those beautiful moments once again. Those little memories may seem small, but they mean the world to me.</p>
+<p>I don't know what the future holds, but I really hope it holds a million more memories of us together. More pictures, more laughter, more adventures and more unforgettable moments.</p>
+<p>I wish you a year full of beautiful surprises, peaceful days, big achievements, genuine smiles and all the happiness your heart can hold.</p>
+<p>Never stop being your lovely, special self. And no matter how busy life gets, I hope we always stay this close.</p>
+<p>Some people become memories, but some become a forever part of our hearts. You're one of those people.</p>
+<p>Love you loads, my bestie. Stay happy, stay blessed and stay my BESTFRIEND FOREVER. 🎀🧿</p>
+<p class="sign">Forever your partner in crime, Hirr! 🌸</p>
+</article></div></div></div></section>
+<section class="section" id="secrets"><div class="wrap"><div class="section-head"><div class="eyebrow">psst... little secrets inside</div><h2>Open When You Need a Smile ✉️</h2><p>Pick an envelope. There's a tiny message waiting just for you.</p></div><div class="envelopes" id="secrets"></div></div></section>
+<section class="section" id="surprises"><div class="wrap"><div class="section-head"><div class="eyebrow">the birthday magic continues</div><h2>A Wish & A Little Gift 🎂</h2><p>Two final surprises, saved especially for you.</p></div><div class="celebrate">
+<div class="cakebox"><div><div class="cake"><div class="flame" id="flame"></div><div class="candle"></div><div class="topcake"></div><div class="tier"></div></div><h3 style="font-size:1.8rem;margin:0">Make a birthday wish!</h3><p class="cake-msg" id="cakeMsg">Close your eyes, make a wish and remember that you deserve every beautiful thing life has to offer.</p><button class="cta" id="wishBtn" onclick="makeWish()">Make a Wish ✨</button></div></div>
+<div class="cakebox"><div><div class="gift" id="gift" onclick="openGift()" role="button" tabindex="0" aria-label="Open birthday gift"><div class="gift-lid"></div><div class="gift-box"></div></div><h3 style="font-size:1.8rem;margin:0">A tiny gift for you</h3><p class="gift-note" id="giftNote">One thing I hope you never forget: No matter where life takes us, you'll always have a special place in my heart. Here's to more memories, more madness and a friendship that never gets old. Love you forever, Riya! 💗</p><button class="ghost" onclick="openGift()">Untie the ribbon 🎀</button></div></div>
+</div></div></section>
+<section class="section" style="padding-top:10px"><div class="wrap paper music"><span>🎵 Riya's little instrumental</span><button class="cta" id="musicToggle" type="button" aria-pressed="false">▶ Play instrumental</button><label for="volume" style="font-size:.85rem">Volume</label><input id="volume" type="range" min="0" max="1" step=".05" value=".28"><span id="musicStatus" style="font-size:.75rem;color:#967e9c">A soft, original lullaby-style melody. Music starts only when you press play.</span></div></section>
+</main>
+<footer class="footer"><div class="script">Your partner in crime, Hirr. ♡</div><p>Made with a million little bits of love for Riya · 25.12.2026</p><a href="#top" style="text-decoration:none">Back to the beginning ↑</a></footer>
+<script src="script.js" defer></script>
+</body></html>
